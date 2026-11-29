@@ -2,6 +2,8 @@
 
 I've spent 20 years getting good at my work. This is the setup that makes Claude work from what I know on long jobs, and it's free to copy.
 
+Most people won't need anything technical for this.
+
 ## What's here
 
 - **instructions.md** is the block for Claude's settings. Paste it at the end of your Instructions box. The last line says "Free setup v1, November 2026." so you can check it all saved.
