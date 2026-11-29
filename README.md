@@ -1,6 +1,6 @@
 # My Claude instructions, free to copy
 
-Copy the parts that keep mine on track for weeks, so yours stops guessing, drifting off the plan and folding when you push back.
+I've spent 20 years getting good at my work. This is the setup that makes Claude work from what I know on long jobs, and it's free to copy.
 
 ## What's here
 
